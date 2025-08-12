@@ -1,0 +1,134 @@
+body {
+  background-color: rgb(201, 235, 249);
+}
+
+.h0 {
+  display: flex;
+}
+
+.h1 {
+  color: rgb(10, 40, 138);
+  background-color: rgb(0, 255, 255);
+  text-align: center;
+  padding: 50px;
+  border-radius: 15px;
+}
+
+.unicorn {
+  background-color: rgb(0, 255, 255);
+  padding: 20px;
+  margin-top: 80px;
+  border-radius: 15px;
+  transition: all 1s;
+  margin-right: 30px;
+  width: 300px;
+}
+
+.unicorn:hover {
+  transform: scale(1.1);
+}
+
+img {
+  width: 250px;
+  height: 250px;
+}
+
+.owl {
+  background-color: lawngreen;
+  border-radius: 15px;
+  transition: all 1s;
+  padding: 20px;
+  margin-top: 80px;
+  border-radius: 15px;
+  transition: all 1s;
+  margin-right: 30px;
+  width: 300px;
+}
+
+.owl:hover {
+  transform: scale(1.1);
+}
+
+.duck {
+  background-color: rgb(213, 250, 140);
+  padding: 20px;
+  margin-top: 80px;
+  border-radius: 15px;
+  transition: all 1s;
+  margin-right: 30px;
+  width: 300px;
+}
+
+.duck:hover {
+  transform: scale(1.1);
+}
+
+.cat {
+  background-color: #b96528;
+  padding: 20px;
+  margin-top: 80px;
+  border-radius: 15px;
+  transition: all 1s;
+  margin-right: 30px;
+  width: 300px;
+}
+
+.cat:hover {
+  transform: scale(1.1);
+}
+
+.tiger {
+  background-color: #f2e9f7;
+  padding: 20px;
+  margin-top: 80px;
+  border-radius: 15px;
+  transition: all 1s;
+  margin-right: 30px;
+  width: 255px;
+  display: flex;
+}
+
+.tiger:hover {
+  transform: scale(1.1);
+}
+
+.form {
+  background-color: rgb(255, 255, 255);
+  width: 500px;
+  border-style: solid;
+  border-color: rgb(0, 255, 234);
+  border-width: 3px;
+  border-radius: 10px;
+  padding: 20px;
+  margin: 0 auto;
+}
+input {
+  width: 90%;
+  background-color: rgb(255, 255, 255);
+  color: white;
+  border-style: solid;
+  border-color: rgb(178, 206, 204);
+  border-width: 1px;
+  border-radius: 5px;
+  margin-bottom: 20px;
+}
+
+select {
+  width: 90%;
+  background-color: rgb(255, 255, 255);
+  border-style: solid;
+  border-color: rgb(178, 206, 204);
+  border-width: 1px;
+  border-radius: 5px;
+  margin-bottom: 20px;
+}
+
+.send {
+  color: rgb(255, 255, 255);
+  background-color: #59adf6;
+}
+
+h3 {
+  color: rgb(38, 89, 173);
+  text-align: center;
+}
